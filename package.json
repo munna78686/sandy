@@ -1,7 +1,7 @@
-{
-  "name": "sandy",
-  "version":1.0.0",
-  "scripts": {
-    "start":"node index.js"
-  }
+​{
+"name": "sandy",
+"version":"1.0.0",
+"scripts": {
+"start": "node index.js"
+}
 }
