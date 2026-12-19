@@ -1,24 +1,14 @@
-​{
-
-"name": "my-node-app",
-
-"version": "1.0.0",
-
-"description": "Node.js Express web app",
-
-"main": "index.js",
-
-"scripts": {
-
-"start": "node index.js"
-
-},
-
-"dependencies": {
-
-"express": "^4.21.2"
-
+{
+  "name": "my-node-app",
+  "version": "1.0.0",
+  "description": "Node.js Express web app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }
 
-}
 
